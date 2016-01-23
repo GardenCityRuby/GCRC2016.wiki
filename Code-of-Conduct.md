@@ -10,7 +10,7 @@ including talks, workshops and parties.
 
 ## Be kind to others
 It is okay to have different opinions and participants are welcome to share their
-opinions with other at event as long as those opinions are about Ruby or
+opinions with other at the event as long as those opinions are about Ruby or
 other related technologies. This is not a platform for sharing views
 regarding gender, race, religion or other political topics that may offend
 other participants. It is not okay to make any participant feel unsafe by
